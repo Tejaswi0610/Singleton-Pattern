@@ -1,0 +1,140 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f6fa;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.navbar {
+  background: linear-gradient(135deg, #6a11cb, #2575fc); /* purple to blue gradient */
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.navbar h1 {
+  font-size: 28px;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+}
+
+.navbar p {
+  font-size: 16px;
+  opacity: 0.95;
+  font-style: italic;
+}
+
+
+main {
+  padding: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.form-row {
+  display: flex;
+  margin-bottom: 10px;
+  gap: 10px;
+}
+.form-row label {
+  flex: 1;
+  font-weight: bold;
+}
+.form-row input {
+  flex: 2;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.demo-block {
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  color: white;
+}
+.demo-block h2 {
+  margin-bottom: 15px;
+}
+
+.demo-block button {
+  margin: 5px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  color: white;
+}
+
+.output-box {
+  margin-top: 15px;
+  min-height: 90px;
+  padding: 12px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.15);
+  font-size: 14px;
+  white-space: pre-wrap;
+  backdrop-filter: blur(4px);
+}
+
+.food {
+  background: linear-gradient(135deg, #ff9800, #ffb74d);
+}
+.food button {
+  background: #e65100;
+}
+.food button:hover {
+  background: #bf360c;
+}
+
+.bank {
+  background: linear-gradient(135deg, #009688, #4db6ac);
+}
+.bank button {
+  background: #00695c;
+}
+.bank button:hover {
+  background: #004d40;
+}
+
+.ecom {
+  background: linear-gradient(135deg, #3f51b5, #5c6bc0);
+}
+.ecom button {
+  background: #283593;
+}
+.ecom button:hover {
+  background: #1a237e;
+}
+
+.ride {
+  background: linear-gradient(135deg, #9c27b0, #ba68c8);
+}
+.ride button {
+  background: #6a1b9a;
+}
+.ride button:hover {
+  background: #4a148c;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  font-size: 14px;
+  background: #fff;
+  border-top: 1px solid #ddd;
+}

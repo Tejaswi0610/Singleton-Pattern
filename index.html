@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CBS</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://kit.fontawesome.com/64d58efce2.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+  <body>
+    <header class="navbar">
+      <h1>✨ Centralized Booking Stop ✨</h1>
+      <p>🍔 Eat • 🏦 Bank • 🛒 Shop • 🚖 Ride — All in One Portal</p>
+    </header>
+
+    <main>
+      <section class="card student-info">
+        <h2><i class="fas fa-user-graduate"></i> Student Information</h2>
+        <form>
+          <div class="form-row">
+            <label>Hall Ticket No:</label
+            ><input type="text" placeholder="2303A5XXXX" />
+          </div>
+          <div class="form-row">
+            <label>Name:</label><input type="text" placeholder="Your Name" />
+          </div>
+          <div class="form-row">
+            <label>Branch:</label><input type="text" placeholder="CSE" />
+          </div>
+          <div class="form-row">
+            <label>Year/Sem:</label><input type="text" placeholder="III/I" />
+          </div>
+        </form>
+      </section>
+
+      <section class="demo-block food">
+        <h2>🍔 Food Delivery App (AppConfig Singleton)</h2>
+        <button onclick="showConfig()">Show Config</button>
+        <button onclick="updateTax()">Update Tax</button>
+        <button onclick="updateDiscount()">Update Discount</button>
+        <button onclick="resetConfig()">Reset</button>
+        <div id="foodOutput" class="output-box"></div>
+      </section>
+
+      <section class="demo-block bank">
+        <h2>🏦 Banking App (BankServer Singleton)</h2>
+        <button onclick="deposit()">Deposit ₹500</button>
+        <button onclick="withdraw()">Withdraw ₹300</button>
+        <button onclick="withdrawBig()">Withdraw ₹5000</button>
+        <button onclick="checkBalance()">Check Balance</button>
+        <button onclick="clearHistory()">Clear History</button>
+        <div id="bankOutput" class="output-box"></div>
+      </section>
+
+      <section class="demo-block ecom">
+        <h2>🛒 E-commerce App (ShoppingCart Singleton)</h2>
+        <button onclick="addLaptop()">Add Laptop</button>
+        <button onclick="addPhone()">Add Phone</button>
+        <button onclick="addHeadphones()">Add Headphones</button>
+        <button onclick="removeItem()">Remove Last Item</button>
+        <button onclick="showCart()">View Cart</button>
+        <button onclick="clearCart()">Clear Cart</button>
+        <div id="ecomOutput" class="output-box"></div>
+      </section>
+
+      <section class="demo-block ride">
+        <h2>🚖 Ride-Hailing App (RideManager Singleton)</h2>
+        <input id="pickup" placeholder="Pickup location" />
+        <input id="drop" placeholder="Drop location" />
+        <button onclick="bookRide()">Book Ride</button>
+        <button onclick="updateRide()">Update Drop</button>
+        <button onclick="showRide()">Show Ride</button>
+        <button onclick="endRide()">End Ride</button>
+        <div id="rideOutput" class="output-box"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Submitted by: ____________________ | Date: ____________</p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
